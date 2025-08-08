@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Essential Meta -->
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Best YouTube Channel for AI Automation in Business</title>
+  <meta name="description" content="Learn how to use AI to automate and scale business processes. Tutorials, playbooks, and real case studies – new videos regularly.">
+  <link rel="canonical" href="https://www.youtube.com/@bo-sar" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:title" content="The Best YouTube Channel for AI Automation in Business" />
+  <meta property="og:description" content="Practical AI automation tutorials for real businesses. Watch now." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.youtube.com/@bo-sar" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- PWA Hints (optional) -->
+  <meta name="theme-color" content="#0f172a" />
+
+  <!-- Favicon (replace with your own path if hosting) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Crect width='128' height='128' rx='24' fill='%230f172a'/%3E%3Cpath d='M40 38h8v52h-8zM80 38h8v52h-8zM58 46h12v36H58z' fill='%23fff'/%3E%3C/svg%3E" />
+
+  <!-- CSS: Modern, responsive, accessible -->
+  <style>
+    :root{
+      --bg: #0b1220; /* slate-950-ish */
+      --surface: #0f172a; /* slate-900 */
+      --muted: #94a3b8; /* slate-400 */
+      --text: #e5e7eb; /* gray-200 */
+      --brand: #22d3ee; /* cyan-400 */
+      --brand-600: #0891b2; /* cyan-700 */
+      --accent: #a78bfa; /* violet-400 */
+      --ok: #34d399; /* emerald-400 */
+      --shadow: 0 10px 30px rgba(3,7,18,.35);
+      --radius: 18px;
+      --maxw: 1200px;
+    }
+    *,*::before,*::after{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Inter, "Helvetica Neue", Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      background: radial-gradient(1200px 800px at 10% -10%, rgba(34,211,238,.12), transparent 60%),
+                  radial-gradient(1000px 700px at 90% -10%, rgba(167,139,250,.12), transparent 60%),
+                  var(--bg);
+      color:var(--text); line-height:1.6;
+    }
+    a{color:inherit}
+    .container{max-width:var(--maxw); margin-inline:auto; padding: 0 20px}
+    .btn{
+      appearance:none; border:0; border-radius:999px; padding:14px 22px; font-weight:700; cursor:pointer;
+      background: linear-gradient(135deg, var(--brand), var(--accent)); color:#0b1220; box-shadow:var(--shadow);
+      text-decoration:none; display:inline-flex; gap:10px; align-items:center; transition: transform .07s ease, box-shadow .2s ease;
+    }
+    .btn:hover{transform:translateY(-1px)}
+    .btn:focus-visible{outline:3px solid #fff3; outline-offset:2px}
+    .btn.secondary{background:#0b1220; color:var(--text); border:1px solid #233044}
+    .btn.block{display:flex; justify-content:center; width:100%}
+
+    /* Header */
+    header{
+      position:sticky; top:0; z-index:50; backdrop-filter:saturate(150%) blur(10px);
+      background: color-mix(in srgb, var(--surface) 80%, transparent); border-bottom:1px solid #1f2937;
+    }
+    .nav{display:flex; align-items:center; justify-content:space-between; height:64px}
+    .brand{display:flex; gap:12px; align-items:center; font-weight:800}
+    .brand-logo{width:30px; height:30px; border-radius:8px; background:linear-gradient(135deg, var(--brand), var(--accent)); display:grid; place-items:center; color:#0b1220; font-size:16px; font-weight:900}
+    .nav-links{display:flex; gap:18px; align-items:center}
+    .nav a{opacity:.9; text-decoration:none}
+    .nav-cta{display:none}
+    .menu-btn{display:none; background:none; border:0; color:var(--text); font-size:24px}
+
+    /* Mobile nav */
+    @media (max-width: 900px){
+      .nav-links{display:none}
+      .nav-cta{display:none}
+      .menu-btn{display:block}
+      .mobile-drawer{position:fixed; inset:0 0 auto auto; width:min(420px, 86vw); height:100vh; background:var(--surface); box-shadow:var(--shadow); transform:translateX(100%); transition:transform .25s ease; padding:28px}
+      .mobile-drawer.open{transform:translateX(0)}
+      .mobile-drawer a{display:block; padding:14px 6px; border-bottom:1px solid #1e293b; text-decoration:none}
+      .mobile-drawer .btn{margin-top:18px; width:100%}
+    }
+
+    /* Hero */
+    .hero{padding: 80px 0 30px}
+    .hero-grid{display:grid; grid-template-columns: 1.1fr 1fr; gap:38px; align-items:center}
+    .eyebrow{letter-spacing:.12em; text-transform:uppercase; color:var(--brand); font-weight:800; font-size:12px}
+    h1{font-size: clamp(32px, 6vw, 56px); line-height:1.08; margin:10px 0 16px}
+    .sub{font-size: clamp(16px, 2.2vw, 20px); color:var(--muted); margin-bottom:22px}
+    .cta-row{display:flex; flex-wrap:wrap; gap:12px; align-items:center}
+
+    /* Video */
+    .video-card{background: #0b1220; border:1px solid #1f2937; border-radius: var(--radius); overflow:hidden; box-shadow: var(--shadow)}
+    .video-wrap{position:relative; padding-bottom:56.25%; height:0}
+    .video-wrap iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
+
+    @media (max-width: 900px){
+      .hero{padding: 60px 0 10px}
+      .hero-grid{grid-template-columns: 1fr;}
+    }
+
+    /* Trust bar */
+    .trust{padding: 28px 0}
+    .trust-logos{display:grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap:18px; opacity:.9}
+    .trust-logos div{background: #0b1220; border:1px dashed #203147; border-radius:12px; padding:14px; text-align:center}
+    @media (max-width: 700px){.trust-logos{grid-template-columns: repeat(2,1fr)}}
+
+    /* Features */
+    .section{padding: 64px 0}
+    .section h2{font-size: clamp(24px, 3.5vw, 40px); margin:0 0 10px}
+    .kicker{color:var(--muted); margin-top:0}
+    .grid-3{display:grid; grid-template-columns: repeat(3, 1fr); gap:18px}
+    @media (max-width: 900px){.grid-3{grid-template-columns: 1fr}}
+    .card{background: var(--surface); border:1px solid #1f2937; border-radius: var(--radius); padding:20px; box-shadow: var(--shadow)}
+    .card h3{margin:8px 0}
+    .icon{width:28px; height:28px; display:inline-block}
+
+    /* CTA banner */
+    .cta-banner{background: linear-gradient(90deg, rgba(34,211,238,.08), rgba(167,139,250,.08)); border:1px solid #1f2937; border-radius: var(--radius); padding:24px; display:flex; align-items:center; justify-content:space-between; gap:16px}
+    @media (max-width: 800px){.cta-banner{flex-direction:column; align-items:flex-start}}
+
+    /* FAQ */
+    .faq-item{border:1px solid #1f2937; border-radius:14px; background: #0b1220; padding:16px}
+    .faq-q{display:flex; justify-content:space-between; align-items:center; cursor:pointer; font-weight:700}
+    .faq-a{max-height:0; overflow:hidden; transition:max-height .25s ease}
+    .faq-item.open .faq-a{max-height:400px}
+
+    /* Footer */
+    footer{padding:40px 0; border-top:1px solid #1f2937; color:var(--muted)}
+    .foot{display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap}
+
+    /* Reveal animations */
+    .reveal{opacity:0; transform: translateY(14px); transition: .6s ease}
+    .reveal.in{opacity:1; transform:none}
+  </style>
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "AI Automation for Business – YouTube Channel",
+    "url": "https://www.youtube.com/@bo-sar",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://www.youtube.com/@bo-sar?search_query={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "name": "How to Start an AI Agency in 2025: The Whole Playbook",
+    "description": "Deep-dive tutorial on building and selling AI automation solutions.",
+    "uploadDate": "2025-05-11",
+    "thumbnailUrl": [
+      "https://i.ytimg.com/vi/ZnaM4SdCmLk/hqdefault.jpg"
+    ],
+    "embedUrl": "https://www.youtube.com/embed/ZnaM4SdCmLk",
+    "publisher": {"@type": "Organization", "name": "Bo Sar"}
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#top">
+        <span class="brand-logo" aria-hidden="true">AI</span>
+        <span>AI Automation Channel</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#features">Features</a>
+        <a href="#faq">FAQ</a>
+        <a href="#watch">Watch</a>
+        <a class="btn" href="https://www.youtube.com/@bo-sar" target="_blank" rel="noopener noreferrer" data-cta="header">Subscribe on YouTube</a>
+      </nav>
+      <button class="menu-btn" aria-controls="mobile-menu" aria-expanded="false" aria-label="Open menu">☰</button>
+    </div>
+    <aside id="mobile-menu" class="mobile-drawer" aria-hidden="true">
+      <nav>
+        <a href="#features">Features</a>
+        <a href="#faq">FAQ</a>
+        <a href="#watch">Watch</a>
+        <a class="btn block" href="https://www.youtube.com/@bo-sar" target="_blank" rel="noopener noreferrer" data-cta="mobile">Subscribe on YouTube</a>
+      </nav>
+    </aside>
+  </header>
+
+  <!-- Hero -->
+  <main id="top" class="hero container">
+    <div class="hero-grid">
+      <div class="reveal">
+        <p class="eyebrow">AI • Automation • Real Business</p>
+        <h1>Automate your business with AI — learn the playbooks that actually work</h1>
+        <p class="sub">Bite-sized tutorials, full-stack builds, and case studies on using AI agents, chatbots, and automations to save time and grow revenue.</p>
+        <div class="cta-row">
+          <a class="btn" href="https://www.youtube.com/@bo-sar" target="_blank" rel="noopener noreferrer" data-cta="hero-primary">Watch on YouTube</a>
+          <a class="btn secondary" href="https://www.youtube.com/@bo-sar" target="_blank" rel="noopener noreferrer" data-cta="hero-secondary">Subscribe Free</a>
+        </div>
+      </div>
+      <section id="watch" class="video-card reveal" aria-label="Featured video">
+        <div class="video-wrap">
+          <iframe 
+            src="https://www.youtube.com/embed/ZnaM4SdCmLk" 
+            title="Featured video"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Trust Bar -->
+  <section class="trust container" aria-label="Trusted by">
+    <div class="trust-logos reveal" aria-hidden="true">
+      <div>Developers</div>
+      <div>Agencies</div>
+      <div>Startups</div>
+      <div>SMBs</div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="section container">
+    <header class="reveal">
+      <h2>What you&#8217;ll learn</h2>
+      <p class="kicker">No fluff. Just practical, production-grade walkthroughs.</p>
+    </header>
+    <div class="grid-3">
+      <article class="card reveal">
+        <span class="icon" aria-hidden="true">🔧</span>
+        <h3>End‑to‑end builds</h3>
+        <p>From API keys to deployment: agents, chatbots, voice, and automation pipelines you can ship today.</p>
+      </article>
+      <article class="card reveal">
+        <span class="icon" aria-hidden="true">📈</span>
+        <h3>Business outcomes</h3>
+        <p>Real examples that reduce costs, increase conversions, and stop repetitive work from draining your team.</p>
+      </article>
+      <article class="card reveal">
+        <span class="icon" aria-hidden="true">🧠</span>
+        <h3>Modern best practices</h3>
+        <p>Prompting, evals, memory, vector search, tool use, and safety — explained clearly and applied.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="container section">
+    <div class="cta-banner reveal">
+      <div>
+        <h3 style="margin:0 0 8px">Ready to automate smarter?</h3>
+        <p style="margin:0; color:var(--muted)">Join thousands learning how to use AI to automate real business processes.</p>
+      </div>
+      <a class="btn" href="https://www.youtube.com/@bo-sar" target="_blank" rel="noopener noreferrer" data-cta="mid-banner">Go to Channel</a>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="container section">
+    <header class="reveal">
+      <h2>FAQ</h2>
+      <p class="kicker">Short answers to common questions.</p>
+    </header>
+    <div class="grid-3">
+      <div class="faq-item reveal">
+        <div class="faq-q" role="button" tabindex="0" aria-expanded="false">What tools and stacks do you cover? <span>＋</span></div>
+        <div class="faq-a" aria-hidden="true"><p>JavaScript/TypeScript, Python, OpenAI APIs, vector DBs like Pinecone, serverless (Cloudflare/AWS), and popular CRMs.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <div class="faq-q" role="button" tabindex="0" aria-expanded="false">Is this for beginners or advanced users? <span>＋</span></div>
+        <div class="faq-a" aria-hidden="true"><p>Both. Each video starts with fundamentals and moves to production-ready patterns with code you can adapt.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <div class="faq-q" role="button" tabindex="0" aria-expanded="false">How often are new videos posted? <span>＋</span></div>
+        <div class="faq-a" aria-hidden="true"><p>Regularly. Subscribe to get notified when in-depth tutorials and breakdowns drop.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container section">
+    <div class="cta-banner reveal">
+      <div>
+        <h3 style="margin:0 0 8px">Get started now</h3>
+        <p style="margin:0; color:var(--muted)">Open the channel and pick a video that matches your current challenge.</p>
+      </div>
+      <a class="btn" href="https://www.youtube.com/@bo-sar" target="_blank" rel="noopener noreferrer" data-cta="bottom">Open YouTube</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container foot">
+      <p>© <span id="year"></span> AI Automation Channel • Built with performance, accessibility, and privacy in mind.</p>
+      <nav aria-label="Social">
+        <a href="https://www.youtube.com/@bo-sar" target="_blank" rel="noopener noreferrer">YouTube</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- JS: accessibility, UX, analytics hooks -->
+  <script>
+    (function(){
+      const doc = document;
+      const mobileBtn = doc.querySelector('.menu-btn');
+      const drawer = doc.getElementById('mobile-menu');
+
+      // Year
+      doc.getElementById('year').textContent = new Date().getFullYear();
+
+      // Mobile menu
+      function toggleDrawer(force){
+        const open = force ?? !drawer.classList.contains('open');
+        drawer.classList.toggle('open', open);
+        const expanded = !!open;
+        mobileBtn.setAttribute('aria-expanded', expanded);
+        drawer.setAttribute('aria-hidden', (!expanded).toString());
+      }
+      mobileBtn.addEventListener('click', () => toggleDrawer());
+      doc.addEventListener('keydown', (e)=>{ if(e.key==='Escape') toggleDrawer(false); });
+
+      // Reveal on scroll
+      const io = new IntersectionObserver((entries)=>{
+        for(const ent of entries){ if(ent.isIntersecting){ ent.target.classList.add('in'); io.unobserve(ent.target); } }
+      },{threshold: .12});
+      doc.querySelectorAll('.reveal').forEach(el=> io.observe(el));
+
+      // FAQ accordion
+      doc.querySelectorAll('.faq-item').forEach(item=>{
+        const q = item.querySelector('.faq-q');
+        const a = item.querySelector('.faq-a');
+        const toggle = ()=>{
+          const isOpen = item.classList.toggle('open');
+          q.setAttribute('aria-expanded', isOpen);
+          a.setAttribute('aria-hidden', (!isOpen).toString());
+        };
+        q.addEventListener('click', toggle);
+        q.addEventListener('keydown', e=>{ if(e.key==='Enter' || e.key===' ') { e.preventDefault(); toggle(); } });
+      });
+
+      // Lightweight analytics hook: log CTA clicks (replace with real analytics)
+      doc.querySelectorAll('[data-cta]').forEach(el=>{
+        el.addEventListener('click', ()=>{
+          // Replace with your analytics tool of choice
+          console.debug('CTA click:', el.dataset.cta);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
